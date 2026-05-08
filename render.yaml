@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: data-recycle-chain-backend
+    env: node
+    plan: starter
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 4000
